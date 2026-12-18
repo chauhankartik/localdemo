@@ -152,6 +152,7 @@ Cross-cutting backend & distributed systems concepts encountered in this lab liv
 
 - [system-design/README.md](system-design/README.md) — General System Design index
   - **Chapter 01:** [Binary Framing, Envelopes & Frames](system-design/01-binary-framing-and-envelopes/THEORY.md) · [BinaryFrameDemo.java](src/main/java/com/practice/systemdesign/_01_binary_framing/BinaryFrameDemo.java)
+  - **Chapter 02:** [Leader–Follower (Master–Slave) Replication](system-design/02-leader-follower-replication/THEORY.md) · [LeaderFollowerDemo.java](src/main/java/com/practice/systemdesign/_02_leader_follower/LeaderFollowerDemo.java)
 
 ---
 
